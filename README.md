@@ -82,7 +82,7 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 
 ## Output
 
-![Uploading image.png…]()
+<img width="988" height="470" alt="image" src="https://github.com/user-attachments/assets/4a334770-46c8-4c77-9dc5-0519b2fab4dc" />
 
 
 ## Viva-Voce Questions
